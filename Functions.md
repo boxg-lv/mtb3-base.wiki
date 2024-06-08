@@ -71,6 +71,8 @@ direction - (default: false) whether to show a signal bar and a beeping noise wh
 
 > Note: Pickups are shown per-player. After picking up a pickup it will disappear and will not show up even after reconnecting. Pickup progress is saved as soon as player finds a pickup.
 
+> Note: Pickups are spawned in batches after the last checkpoint is entered. Pickups are not going to be spawned if a certain score is not reached. For example, if a checkpoint is at score 5 and after score 5 there are multiple pickups, then the pickups are going to be created when player enters the 5th checkpoint.
+
 ## AddTournamentVehicle
 ```
 AddTournamentVehicle(modelid, Float:spawnX, Float:spawnY, Float:spawnZ, Float:angle, colour1, colour2, pointid);
@@ -96,3 +98,78 @@ pointid - score at which the vehicle is going to be unlocked, use 'INVALID_POINT
 > Note: The function should not be thought as "spawned vehicle", but rather as a "spawn point for vehicle". If a player enters a vehicle, then a new one is going to be spawned in the old vehicle's place after 10 seconds. This means you don't need to create vehicle spawns for all players, but you should consider creating checkpoints and pickups in such a manner that different players arrive at the vehicles at different times.
 
 > Note: When player enters a vehicle, the vehicle is registered as the player's vehicle and will be summoned when /car is used. If the vehicle is destroyed (or drowned), then the vehicle is not respawned automatically, the player needs to use /car.
+
+## OverrideSpawnForPointID
+```
+OverrideSpawnForPointID(pointid, overridetopointid);
+```
+
+Overrides the default spawning behaviour for a specific `pointid` and forces the player to be spawned at `overridetopointid` on player spawn.
+
+```
+pointid - the score of the player when to override default spawning behavior
+overridetopointid - the point id to use as spawning point for the player
+```
+
+> Note: This function is most useful when used in the `AdditionalPointConfig` call.
+> Note: Function has no effect on point ids that are pickups. Only has effect on regular and race checkpoints.
+
+## OverrideNextCPForPointID
+```
+OverrideNextCPForPointID(pointid, Float:NextX, Float:NextY, Float:NextZ);
+```
+
+Override the angle of a race checkpoint regardless of the next checkpoint's location.
+
+```
+NextX - X coordiante of the location to point at
+NextY - Y coordiante of the location to point at
+NextZ - Z coordiante of the location to point at
+```
+
+> Note: This function is most useful when used in the `AdditionalPointConfig` call.
+> Note: This function only has an effect on race checkpoints.
+
+## BlockCarSpawnForPointID
+```
+BlockCarSpawnForPointID(pointid);
+```
+
+Prevent a player from spawning a vehicle at a specific score.
+
+```
+pointid - score at which player is not allowed to use /car
+```
+
+> Note: This function is most useful when used in the `AdditionalPointConfig` call.
+> Note: Function only limits the use of /car, it does not remove player's vehicle when entering a checkpoint. Mostly useful to prevent players from accessing the next checkpoint of foot and then summon a vehicle.
+
+## ShowPlayerTooltip
+```
+ShowPlayerTooltip(playerid, const text[]);
+```
+
+Displayer a single-player style tooltip window with a predefined text.
+
+```
+playerid - the player's id to whom show the tooltip
+text[] - the text to be shown, variables such as ~k~~VEHICLE_FIREWEAPON_ALT~ can be used here
+```
+
+> Note: This function is most useful when used in `AdditionalTournamentCalls` call.
+> Note: A default tooltip will be shown after 8 seconds when player finishes the tournament, informing the player about the spectating function
+
+## ShowPlayerObjective
+```
+ShowPlayerObjective(playerid, const text[]);
+```
+
+Displayer a single-player style mission text in the bottom middle of the screen.
+
+```
+playerid - the player's id to whom show the tooltip
+text[] - the text to be shown, variables such as ~g~ can be used here
+```
+
+> Note: This function is most useful when used in `AdditionalTournamentCalls` call.
+> Note: A default objective is shown to the player when the race point type changes, for example, an objective is shown when player enters a checkpoint, but the next point is a pickup, informing the player that they need to find pickups.
