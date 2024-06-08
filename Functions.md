@@ -178,3 +178,29 @@ text[] - the text to be shown, variables such as ~g~ can be used here
 > Note: This function is most useful when used in `AdditionalTournamentCalls` call.
 
 > Note: A default objective is shown to the player when the race point type changes, for example, an objective is shown when player enters a checkpoint, but the next point is a pickup, informing the player that they need to find pickups.
+
+## CreateMineField
+```
+CreateMineField(Float:MinX, Float:MinY, Float:MinZ, Float:MaxX, Float:MaxY, Float:MaxZ);
+```
+
+Creates a dynamically generated field of explosive barrels.
+
+```
+MinX - Lowest X value of the area
+MinY - Lowest Y value of the area
+MinZ - Lowest Z value at which barrels can be spawned
+MaxX - Highest X value of the area
+MaxY - Highest Y value of the area
+MaxZ - Highest Z value under which the barrels can be spawned
+```
+
+> Note: Function is most useful when used in the `SetupTournamentExtras` call.
+
+> Note: Barrels are going to be generated regardless of the player's score. There is a chance that a player can randomly discover these barrels. Make sure you plan the routes in a way that players don't accidentally drive through the barrels.
+
+> Note: The spawning distance of barrels are small to prevent players from blowing up all the barrels and clearing the route.
+
+> Note: Mine fields have the best effect when drunk level is set in the `AdditionalTournamentCalls`.
+
+> Note: Function places barrels on the surface, the MinZ and MaxZ is used to find the surface coordinates even when there are other surfaces above the player.
