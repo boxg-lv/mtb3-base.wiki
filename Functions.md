@@ -112,6 +112,7 @@ overridetopointid - the point id to use as spawning point for the player
 ```
 
 > Note: This function is most useful when used in the `AdditionalPointConfig` call.
+
 > Note: Function has no effect on point ids that are pickups. Only has effect on regular and race checkpoints.
 
 ## OverrideNextCPForPointID
@@ -128,6 +129,7 @@ NextZ - Z coordiante of the location to point at
 ```
 
 > Note: This function is most useful when used in the `AdditionalPointConfig` call.
+
 > Note: This function only has an effect on race checkpoints.
 
 ## BlockCarSpawnForPointID
@@ -142,6 +144,7 @@ pointid - score at which player is not allowed to use /car
 ```
 
 > Note: This function is most useful when used in the `AdditionalPointConfig` call.
+
 > Note: Function only limits the use of /car, it does not remove player's vehicle when entering a checkpoint. Mostly useful to prevent players from accessing the next checkpoint of foot and then summon a vehicle.
 
 ## ShowPlayerTooltip
@@ -157,6 +160,7 @@ text[] - the text to be shown, variables such as ~k~~VEHICLE_FIREWEAPON_ALT~ can
 ```
 
 > Note: This function is most useful when used in `AdditionalTournamentCalls` call.
+
 > Note: A default tooltip will be shown after 8 seconds when player finishes the tournament, informing the player about the spectating function
 
 ## ShowPlayerObjective
@@ -172,4 +176,5 @@ text[] - the text to be shown, variables such as ~g~ can be used here
 ```
 
 > Note: This function is most useful when used in `AdditionalTournamentCalls` call.
+
 > Note: A default objective is shown to the player when the race point type changes, for example, an objective is shown when player enters a checkpoint, but the next point is a pickup, informing the player that they need to find pickups.
