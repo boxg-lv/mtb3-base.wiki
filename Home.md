@@ -42,16 +42,19 @@ AddCheckPoint(1.0, 2.0, 3.0, 4.0, NO_INTERIOR, VEHICLE_REQUIRED);
 AddPickupPoint(1580, 1.0, 2.0, 3.0, SHOW_DIRECTION);
 ```
 Note: There are multiple parameters that can be used on these functions. Make sure to check the documentation for them.
+
 8. Add vehicles in the `SetupTournamentVehicles` function by using `AddTournamentVehicle`:
 ```
 AddTournamentVehicle(451,1.0, 2.0, 3.0, 4.0,-1,-1, 2);
 ```
 Note: In this tournament base you need to find a vehicle first before you can use it. Each vehicle can be made to be unlocked at a certain score.
+
 9. Adjust these two variables to match your actual tournament point count and vehicle count:
 ```
 #define MAX_TPOINTS 10
 #define MAX_TVEHICLES 10
 ```
 Note: You can later start the gamemode and you will be warned if one of these values are not properly set. You can use the error messages to later determine the correct values.
+
 10. Compile the gamemode and have fun!
 
