@@ -12,7 +12,7 @@ MTB Race 3 tournament base can be used in these very simple steps (but can be la
 #define WAITING_WEAPON3 WEAPON_SHOTGSPA
 #define WAITING_AMMO3 10
 ```
-Note: These are the weapons that are given to players when they spawn and the tournament is not started yet. They are removed as soon as the tournament is started.
+> Note: These are the weapons that are given to players when they spawn and the tournament is not started yet. They are removed as soon as the tournament is started.
 3. Adjust the "tournament weapon", if needed:
 ```
 #define TOURNAMENT_WEAPON WEAPON_TEC9
