@@ -99,7 +99,7 @@ AddTournamentVehicle(451,1.0, 2.0, 3.0, 4.0,-1,-1, 2);
 
 10. Compile the gamemode and have fun!
 
-## ColAndreas
+### ColAndreas
 
 MTB Race 3 uses ColAndreas to generate bomb and mine fields. To successfully run the tournament base you will need to generate a new databse using [ColAndreasWizard.exe](https://github.com/Pottus/ColAndreas/releases/download/1.5.0/ColAndreasWizard.exe) and place the resulting file in scriptfiles/colandreas/ColAndreas.cadb!
 
