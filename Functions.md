@@ -204,3 +204,19 @@ MaxZ - Highest Z value under which the barrels can be spawned
 > Note: Mine fields have the best effect when drunk level is set in the `AdditionalTournamentCalls`.
 
 > Note: Function places barrels on the surface, the MinZ and MaxZ is used to find the surface coordinates even when there are other surfaces above the player.
+
+## AddPOI
+```
+AddPOI(Float:pX, Float:pY, Float:pZ, const label[]);
+```
+
+Add a floating label on the map at the certain location. Usually used for Easter eggs.
+
+```
+pX - X coordinate of the POI
+pY - Y coordinate of the POI
+pZ - Z coordinate of the POI
+label - text to show on the POI
+```
+
+> Note: These locations can be visited using /poi.
