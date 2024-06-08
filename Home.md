@@ -1,3 +1,37 @@
+## Setup
+
+Before you can start making your own tournaments, you need to setup your environment.
+1. Install "sampctl"
+* In case you are using [Windows](https://github.com/Southclaws/sampctl/wiki/Windows)
+* In case you are using [Linux](https://github.com/Southclaws/sampctl/wiki/Linux)
+
+2. Install git
+* Check this [Guide](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+3. Open your Terminal/Konsole/CMD/PowerShell and clone the project:
+```
+git clone https://github.com/boxg-lv/mtb3-base.git
+cd mtb3-base
+```
+
+4. Make sure you can build the code before making changes:
+```
+sampctl ensure
+sampctl build
+```
+
+5. Run the server to make sure all plugins are loaded
+```
+sampctl run
+```
+
+6. If you see the following message near the end of the console output, then you can start make your own tournament!
+```
+----------
+MTB Race 3 loaded
+----------
+```
+
 ## Instructions
 
 MTB Race 3 tournament base can be used in these very simple steps (but can be later made much more advance):
