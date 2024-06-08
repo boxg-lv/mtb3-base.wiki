@@ -4,12 +4,14 @@ MTB Race 3 tournament base can be used in these very simple steps (but can be la
 1. Change the name of the tournament by changing the following parameter:
 `#define TOURNAMENT_NAME`
 2. Adjust the "wait time weapons", but you can also leave them to defaults:
-`#define WAITING_WEAPON1 WEAPON_CHAINSAW`
-`#define WAITING_AMMO1 1`
-`#define WAITING_WEAPON2 WEAPON_GRENADE`
-`#define WAITING_AMMO2 2`
-`#define WAITING_WEAPON3 WEAPON_SHOTGSPA`
-`#define WAITING_AMMO3 10`
+```
+#define WAITING_WEAPON1 WEAPON_CHAINSAW
+#define WAITING_AMMO1 1
+#define WAITING_WEAPON2 WEAPON_GRENADE
+#define WAITING_AMMO2 2
+#define WAITING_WEAPON3 WEAPON_SHOTGSPA
+#define WAITING_AMMO3 10
+```
 Note: These are the weapons that are given to players when they spawn and the tournament is not started yet. They are removed as soon as the tournament is started.
 3. Adjust the "tournament weapon", if needed:
 `#define TOURNAMENT_WEAPON WEAPON_TEC9`
