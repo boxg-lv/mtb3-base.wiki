@@ -34,6 +34,7 @@ Note: You can use `INVALID_VEHICLE_MODEL` to not allow players to use /car on fi
 SetSpawnPoint(2492.0215,-1668.3228,13.3438,88.9091, 32.0);
 ```
 Note: Spawns are randomized within the radius.
+
 7. Add a checkpoint to the `SetupTournamentPoints` function, use `AddRacePoint`, `AddCheckPoint`, `AddPickupPoint` in any order to create progression the way you like:
 ```
 AddRacePoint(CP_GROUND, 1.0, 2.0, 3.0, 4.0);
